@@ -1,7 +1,7 @@
 # ogauploader-items
 
 The seeder half of a two-stage ArchiveTeam-style project for
-[ogauploader.com](https://ogauploader.com/). [`ogauploader-grab`](https://github.com/kanuvutiq/ogauploader-grab)'s
+[ogauploader.com](https://ogauploader.com/). [`ogauploader-grab`](https://github.com/snavorious/ogauploader-grab)'s
 `pipeline.py` is stage two: it consumes `uploader:<name>` items a tracker
 hands it. This is stage one.
 
